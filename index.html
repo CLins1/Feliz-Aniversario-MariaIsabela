@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Música de fundo (coloque o caminho do seu arquivo .mp3 no src) -->
+    <audio id="bg-music" loop>
+        <source src="Livre Serei Frei Gilson e Lohane Dias.mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+    </audio>
+
+    <!-- TELA INICIAL -->
+    <div id="intro-screen" class="intro-overlay">
+        <div class="intro-card">
+            <span class="badge">Surpresa Especial</span>
+            <h1>Tem certeza que deseja abrir seu presente?</h1>
+            <p>Aumente o volume antes de entrar.</p>
+            <button id="btn-enter" class="btn-primary">Sim, quero abrir!</button>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="main-content" class="hidden">
+
+        <header class="hero">
+            <button id="btn-music-toggle" class="music-control" title="Pausar ou tocar música">
+                🔊 Música tocando
+            </button>
+
+            <!-- FOTO DA ANIVERSARIANTE NO TOPO -->
+            <div class="hero-photo-wrapper">
+                <img src="aniversariante.jpeg" alt="Foto da aniversariante" class="hero-photo">
+            </div>
+
+            <h1>Feliz Aniversário!</h1>
+            <p class="subtitle">Preparamos este cantinho para celebrar você e os nossos melhores momentos.</p>
+        </header>
+
+        <!-- SLIDER DE FOTOS -->
+        <section class="slider-section">
+            <div class="slider-container">
+                <div class="slider-track" id="slider-track">
+                    <img src="ALGUEM.jpg" alt="Momento 1" class="slide">
+                    <img src="FeLops.jpg" alt="Momento 2" class="slide">
+                    <img src="Amanda.jpg" alt="Momento 3" class="slide">
+                    <img src="Ana Laura.jpg" alt="Momento 4" class="slide">
+                    <img src="barbara.jpg" alt="Momento 5" class="slide">
+                    <img src="barbara2.jpg" alt="Momento 6" class="slide">
+                    <img src="JuClemente.jpg" alt="Momento 7" class="slide">
+                    <img src="JuClemente2.jpg" alt="Momento 8" class="slide">
+                    <img src="JuClemente3.jpg" alt="Momento 9" class="slide">
+                    <img src="JuClemente4.jpg" alt="Momento 10" class="slide">
+                    <img src="Kathellyn.jpg" alt="Momento 11" class="slide">
+                    <img src="Lara.jpg" alt="Momento 12" class="slide">
+                    <img src="Lara2.jpg" alt="Momento 13" class="slide">
+                    <img src="Maria Clara.jpg" alt="Momento 14" class="slide">
+                    <img src="Maria Clara2.jpg" alt="Momento 15" class="slide">
+                    <img src="Maria Clara3.jpg" alt="Momento 16" class="slide">
+                    <img src="Maria Clara4.jpg" alt="Momento 17" class="slide">
+                    <img src="Maria Clara5.jpg" alt="Momento 18" class="slide">
+                    <img src="Maria Clara6.jpg" alt="Momento 19" class="slide">
+                    <img src="Paula.jpg" alt="Momento 20" class="slide">
+                    <img src="Paula2.jpg" alt="Momento 21" class="slide">
+                    <img src="Paula3.jpg" alt="Momento 22" class="slide">
+                    <img src="Paula4.jpg" alt="Momento 23" class="slide">
+                    <img src="Sophia Gatti.jpg" alt="Momento 24" class="slide">
+                    <img src="Sophia Gatti2.jpg" alt="Momento 25" class="slide">
+                    <img src="Sophia Gatti3.jpg" alt="Momento 26" class="slide">
+                    <img src="Sophia Gatti4.jpg" alt="Momento 27" class="slide">
+                    <img src="Sophia Gatti5.jpg" alt="Momento 28" class="slide">
+                    <img src="Sophia Gatti6.jpg" alt="Momento 29" class="slide">
+                    <img src="Sophia Gatti7.jpg" alt="Momento 30" class="slide">
+                    <img src="Sophia Gatti8.jpg" alt="Momento 31" class="slide">
+                    <img src="Sophia Gatti9.jpg" alt="Momento 32" class="slide">
+                    <img src="Sophia Gatti10.jpg" alt="Momento 33" class="slide">
+                    <img src="Sophia Gatti11.jpg" alt="Momento 34" class="slide">
+                    <img src="Sophia Gatti12.jpg" alt="Momento 35" class="slide">
+                    <img src="Sophia Gatti13.jpg" alt="Momento 36" class="slide">
+                    <img src="Sophia Gatti14.jpg" alt="Momento 37" class="slide">
+                    <img src="Sophia Gatti15.jpg" alt="Momento 38" class="slide">
+                    <img src="Sophia Gatti16.jpg" alt="Momento 39" class="slide">
+                    <img src="Sophia Gatti17.jpg" alt="Momento 40" class="slide">
+                    <img src="Sophia Gatti18.jpg" alt="Momento 41" class="slide">
+                    <img src="Violin.jpg" alt="Momento 42" class="slide">
+                    <img src="Violin2.jpg" alt="Momento 43" class="slide">
+                    <img src="Violin3.jpg" alt="Momento 44" class="slide">
+                    <img src="Violin4.jpg" alt="Momento 45" class="slide">
+                    <img src="Bia.jpg" alt="Momento 46" class="slide">
+                </div>
+
+                <button type="button" class="slider-btn prev" id="prev-slide"
+                    aria-label="Foto anterior">&#10094;</button>
+                <button type="button" class="slider-btn next" id="next-slide"
+                    aria-label="Próxima foto">&#10095;</button>
+            </div>
+            <div class="slider-dots" id="slider-dots"></div>
+        </section>
+
+        <!-- SEÇÃO DAS CARTINHAS -->
+        <section class="letters-section">
+            <h2>Cartinhas para você</h2>
+            <p class="section-desc">Clique em cada envelope para ler a mensagem.</p>
+
+            <div class="letters-grid">
+
+                <!-- CARTINHA 1 -->
+                <button type="button" class="letter-card" data-remetente="De: Larissa" data-foto="ALGUEM.jpg"
+                    data-mensagem="Feliz seu dia, mariazinha!&#10;&#10;Aproveita mto, que Deus te abençoe sempre, obgda por dividir seu refri cmg sempre, por me explicar matemática (as vezes vc nem sabe), obgda pela paciência cmg (as vezes é pouca tbm), agradeço pela sua amizade.&#10;&#10;Eu te amo! ❤️">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Larissa</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 2 -->
+                <button type="button" class="letter-card" data-remetente="De: FeLopes" data-foto="FeLops.jpg"
+                    data-mensagem="Mariaa, vc é uma pessoa mto especial pra mim!&#10;&#10;Que Deus te abençoe sempre e que Nossa Senhora te proteja com seu manto sagrado!!&#10;&#10;Smp que precisar pode contar cmg. Vc é luz, amo vcc 🙏🏻💛">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: FeLopes</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 3 -->
+                <button type="button" class="letter-card" data-remetente="De: Maria Clara"
+                    data-foto="Maria Clara6.jpg"
+                    data-mensagem="Maria, finalmente chegou o grande dia: os seus 15 anos.
+Muuito obrigada por tudo, cada abraço, sorriso e cada momentos que passamos juntas nesses 10 anos (ou mais). Saiba q sou extremamente agradecida a Deus por ter me dado vc, e desejo q nessa nova fase seu caminho seja sempre iluminado pelo Espírito Santo e q Nossa Senhora esteja sempre intercedendo pela sua vida, para q vc sempre continue sendo essa pessoa tão incrível, especial e amada por todos. Eu te amo!!">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Maria Clara</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 4 -->
+                <button type="button" class="letter-card" data-remetente="De: Amanda" data-foto="Amanda.jpg"
+                    data-mensagem="Feliz dia mariaaa!! 🤍
+Espero que seu dia seja maravilhoso e que você aproveite muitooo. Te desejo tudo de melhor nessa vida, e que você consiga realizar todos os seus sonhos. Que essa nova fase seja cheia de momentos incríveis que possamos guardar juntas (igual quando vc chamava todo mundo de boy AKAKAKA). Obrigada por ser essa menina tão especial e que eu tenho o privilégio de chamar de amiga!! 
+Te amo muito e espero que seu dia seja tão especial quanto você!! 💞💞">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Amanda</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 5 -->
+                <button type="button" class="letter-card" data-remetente="De: Lara" data-foto="Lara.jpg"
+                    data-mensagem="Oiiiii
+Maria,
+Você merece tudo de bom que a vida tem a oferecer
+Saiba que você é uma das pessoas que mais me proporciona memórias (de vc me perturbando na maioria) na minha vida, e são esses momentos que fazem você ser uma amiga tão especial pra mim❤️
+Feliz aniversário 🎉🎉">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Lara</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 6 -->
+                <button type="button" class="letter-card" data-remetente="De: Ana Laura" data-foto="Ana Laura.jpg"
+                    data-mensagem="PARABÉNS  PRINCESA 
+Que Deus te proteja e te abençoe sempre e que a Virgem Maria te cubra com o seu manto sagrado. Muito obrigada por todas as nossas risadas, histórias, encontros e até mesmo as nossas brigas kkkk. Vc pode sempre contar comigo para tudo que precisar, até mesmo nas ideias mais loucas que vc tiver.
+Que o espírito santo sempre te  guie e que esse novo ciclo seja cheio de alegrias, conquistas e bençãos. EU TE AMOO MUITOOO 💛">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Ana Laura</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 7 -->
+                <button type="button" class="letter-card" data-remetente="De: Sophia Gatti" data-foto="Sophia Gatti18.jpg"
+                    data-mensagem="Feliz aniversário Maa❤️
+É bem engraçado pensar que no começo do ano a gente nem se falava direito e que esse ano acabou aproximando tanto a gente. E foi uma das melhores coisas que aconteceram!!
+Espero que seu novo ciclo seja lindo, cheio de momentos incríveis e de muita felicidade. Te amo muitãoooo💌">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Sophia Gatti</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 8 -->
+                <button type="button" class="letter-card" data-remetente="De: Kathellyn" data-foto="Kathellyn.jpg"
+                    data-mensagem="Isa, obrigado por tudo, pelos dias na igreja, pelos desabafos, risadas e brincadeiras, mesmo nos conhecendo a tão pouco tempo, parece que já te conheço há anos, admiro o quanto você é gentil, esforçada e inteligente
+Tomara que vc não atrase pro seu próprio aniversário em, obrigada por tudo, te amo💗
+Que Deus te abençoe sempre e que Maria te cubra com seu gracioso manto sagrado🩵💗">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Kathellyn </h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 9 -->
+                <button type="button" class="letter-card" data-remetente="De: Sophia Violin" data-foto="Violin4.jpg"
+                    data-mensagem="Oii Maria!! Chegou os seus 15 e que Deus esteja sempre te abençoando e te protegendo, guiando seus passos, iluminando seus caminhos. Que Nossa Senhora te cubra com seu manto sagrado e intercedendo por você em todos os momentos. ❤️
+
+Nunca se esqueça da menina incrível e maravilhosa que é e que Deus tem planos lindos para sua vida e que Ele nunca deixa de cuidar de você. Que sua fé seja sempre maior que qualquer dificuldade e que nunca faltem motivos para sorrir e agradecer.
+
+Como dizia Santa Teresinha do Menino Jesus: “Para mim, a oração é um impulso do coração, é um simples olhar lançado ao céu.” 🌹
+
+Que você nunca perca esse coração cheio de fé e amor e que Deus e Maria estejam sempre com você. Conte comigo sempre sempre, eu amo vc dmss! ❤️">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Sophia Violin </h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 10 -->
+                <button type="button" class="letter-card" data-remetente="De: Julia Clemente" data-foto="JuClemente3.jpg"
+                    data-mensagem="Maria vc eh uma pessoa muitooo especial pra mim!
+Que vc n deixa ngm apagar esse brilho do Espírito Santo q vc tem.
+Vc eh uma inspiração de igreja pra mim, te amoo💗💗">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Julia Clemente</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 11 -->
+                <button type="button" class="letter-card" data-remetente="De: Mariana Prado " data-foto="Sophia Gatti5.jpg"
+                    data-mensagem="No meio dessa loucura que é a vida, Deus envia pessoas que são como luz e você é uma delass, Maria, que o amor de Deus reflita em você, para mim você se tornou especial de forma muito genuína. Te desejo muito amor, sabedoria e sonhos realizados. Que Nossa Senhora te proteja hoje e sempreee. Amo você, nossa amizade, sua fé e sua vida!">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Mariana Prado</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 12 -->
+                <button type="button" class="letter-card" data-remetente="De: Paula" data-foto="Paula4.jpg"
+                    data-mensagem="feliz diaa mariaaa
+quero te desejar as melhores coisas do mundo, que Deus sempre te abençoe e Maria de cubra com seu manto sagrado, que você continue sendo essa pessoa incrível que alegra os outros por onde passa, quero agradecer por todos os momentos e risadas juntas, saiba que pode sempre contar comigo em qualquer momento 
+aproveita essa nova fase
+eu te amooooo muitooo🤍🤍">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Paula </h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 13 -->
+                <button type="button" class="letter-card" data-remetente="De: Maria Klara" data-foto="aniversariante.jpeg"
+                    data-mensagem="Feliz aniversário mariaaa
+Parabéns pelo seu dia princesa, espero q seja um dia muito lindo e especial, sei q nn somos tão próximas, mais já te considero uma amg muito especial pra mim, q Deus te abençoe e ilumine sempre, e q vc continue sendo essa menina linda, maravilhosa, alegre e muito abençoada 
+Eu te amo MTTTT ❤️ ❤️❤️">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Maria Klara</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 14 -->
+                <button type="button" class="letter-card" data-remetente="De: Bia" data-foto="Bia.jpg"
+                    data-mensagem="Feliz 15 minha princesa! Vc é uma das melhores pessoas que eu poderia conhecer, obrigada por fazer parte da minha vida. Continue sempre sendo essa menina incrível!! Te amo muitoo🤍">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Bia</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+                <!-- CARTINHA 15 -->
+                <button type="button" class="letter-card" data-remetente="De: Lins" data-foto="aniversariante.jpeg"
+                    data-mensagem="Feliz aniversário Maria Isabela!! Que Deus te abençoe muito e Maria te cubra com seu manto sagrado. Desde quando te conhec por uma brincadeira besta, sabia que era uma menina incrivel e muito dedicada a tudo que fazia, mesmo que a gente não converse sempre, estarei aqui para quando precisar da minha ajuda em qualquer situação. E no momento minhas palavras para descrever tudo o que eu precisaria nessa cartinha.">
+                    <div class="envelope-icon">✉️</div>
+                    <h3>De: Lins</h3>
+                    <span>Clique para abrir</span>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="reasons-section">
+            <div class="reasons-card">
+                <span class="reasons-badge">Para lembrar sempre</span>
+                <h2>Motivos pelos quais te amamos</h2>
+                <p id="reason-text" class="reason-display">
+                    Clique no botão abaixo para descobrir um motivo ✨
+                </p>
+                <button type="button" id="btn-new-reason" class="btn-reason">
+                    Sortear um motivo
+                </button>
+            </div>
+        </section>
+
+        <footer>
+            <p>Feito com carinho para o seu dia</p>
+        </footer>
+    </main>
+
+    <!-- MODAL PARA LER A CARTINHA -->
+    <div id="letter-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button type="button" id="close-modal" class="close-btn" aria-label="Fechar cartinha">&times;</button>
+            <div class="modal-photo-wrapper">
+                <img id="modal-img" src="" alt="Foto com a aniversariante">
+            </div>
+            <div class="modal-body">
+                <h3 id="modal-sender">Nome da Pessoa</h3>
+                <p id="modal-message">Texto da cartinha...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
